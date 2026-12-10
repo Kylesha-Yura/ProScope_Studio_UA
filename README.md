@@ -1,3 +1,4 @@
+<img width="1400" height="920" alt="ProScope_20261210_233634" src="https://github.com/user-attachments/assets/c04e2e26-d158-47d1-92ba-141ecb49f2b9" />
 # 🖥️ Zeeweii Pro Oscilloscope Studio (by Kylesha.Yura)
 
 **Платформа:** Windows 10 / 11 (x64) | **Версія:** 1.0.0 | **Мови:** Українська, English, Русский, 简体中文

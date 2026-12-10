@@ -36,8 +36,8 @@
 ## 📸 Скріншоти / Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/10bae7a9-e299-4bbc-a10d-0826be01838e" width="420" alt="Головне вікно осцилографа" />
-  <img src="ПОСИЛАННЯ_НА_СКРІНШОТ_2" width="420" alt="Спектральний аналізатор БПФ" />
+  <img src="https://github.com/user-attachments/assets/56dc54ba-fa44-4e7f-a4e6-75dc1f5afccc" width="420" alt="1" />
+  <img src="https://github.com/user-attachments/assets/1031520b-0712-4504-a147-7ea9bd2d88ae" width="420" alt="2" />
 </p>
 
 ---

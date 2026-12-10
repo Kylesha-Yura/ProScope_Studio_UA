@@ -24,10 +24,7 @@
 ## 📸 Скріншоти Програми / Screenshots
 
 
-
 <img width="1583" height="920" alt="ProScope_20261211_005534" src="https://github.com/user-attachments/assets/4be5e39b-c4bb-4587-b664-e8641defee63" />
-
-
 
 
 
@@ -46,7 +43,11 @@
   <img src="https://github.com/user-attachments/assets/9be6d920-2efc-4973-ad6b-72c640c9a031" width="48%" alt="11" />
   <img src="https://github.com/user-attachments/assets/922417ce-fde0-4800-9f90-d35f42f38c22" width="48%" alt="11" />
   <img src="https://github.com/user-attachments/assets/4be5e39b-c4bb-4587-b664-e8641defee63" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/a360e4b3-3813-468d-a11e-9cb486569dc0" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/117448af-0c05-40e1-a6d1-660f1c9ef24a" width="48%" alt="11" />
 </p>
+
+
 
 ## 📸 Скріншоти прошивкі перевода на укр мову замість китайської / Screenshots
 

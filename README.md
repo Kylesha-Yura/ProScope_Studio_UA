@@ -21,21 +21,29 @@
 * **🔧 Вбудований прошивальник (`.fls`):** Оновлення прошивки осцилографа прямо з програми в один клік.
 * **🌐 Багатомовність:** Автоматичне визначення мови системи (**Українська, English, Русский, 简体中文**).
 
-## 📸 Скріншоти / Screenshots
+## 📸 Скріншоти Програми / Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/56dc54ba-fa44-4e7f-a4e6-75dc1f5afccc" width="420" alt="1" />
-  <img src="https://github.com/user-attachments/assets/1031520b-0712-4504-a147-7ea9bd2d88ae" width="420" alt="2" />
-  <img src="https://github.com/user-attachments/assets/421348f2-0a63-4fd0-b1b1-6fa0cb94504a" width="420" alt="3" />
-  <img src="https://github.com/user-attachments/assets/7820844b-cb9b-4c5a-ac7d-323e5c00d8a5" width="420" alt="4" />
-  <img src="https://github.com/user-attachments/assets/5b0779b0-0946-43f8-b286-0bdf27f113f7" width="420" alt="5" />
-  <img src="https://github.com/user-attachments/assets/92d036b4-7d15-4d4a-9cfa-e56db3a4b1b0" width="420" alt="6" />
-  <img src="https://github.com/user-attachments/assets/df5cddf3-e344-494b-9b9a-c94580d36908" width="420" alt="7" />
-  <img src="https://github.com/user-attachments/assets/c0ab987b-ae35-44b5-a823-0408b62963ec" width="420" alt="8" />
-  <img src="https://github.com/user-attachments/assets/2c417861-fd06-4bba-b703-1fe7abe8ccbf" width="420" alt="9" />
-  <img src="https://github.com/user-attachments/assets/a7984e8c-03a5-493d-ad38-451377b93225" width="420" alt="10" />
-  <img src="https://github.com/user-attachments/assets/10bae7a9-e299-4bbc-a10d-0826be01838e" width="420" alt="11" />
-  
+  <img src="https://github.com/user-attachments/assets/56dc54ba-fa44-4e7f-a4e6-75dc1f5afccc" width="48%" alt="1" />
+  <img src="https://github.com/user-attachments/assets/1031520b-0712-4504-a147-7ea9bd2d88ae" width="48%" alt="2" />
+  <img src="https://github.com/user-attachments/assets/421348f2-0a63-4fd0-b1b1-6fa0cb94504a" width="48%" alt="3" />
+  <img src="https://github.com/user-attachments/assets/7820844b-cb9b-4c5a-ac7d-323e5c00d8a5" width="48%" alt="4" />
+  <img src="https://github.com/user-attachments/assets/5b0779b0-0946-43f8-b286-0bdf27f113f7" width="48%" alt="5" />
+  <img src="https://github.com/user-attachments/assets/92d036b4-7d15-4d4a-9cfa-e56db3a4b1b0" width="48%" alt="6" />
+  <img src="https://github.com/user-attachments/assets/df5cddf3-e344-494b-9b9a-c94580d36908" width="48%" alt="7" />
+  <img src="https://github.com/user-attachments/assets/c0ab987b-ae35-44b5-a823-0408b62963ec" width="48%" alt="8" />
+  <img src="https://github.com/user-attachments/assets/2c417861-fd06-4bba-b703-1fe7abe8ccbf" width="48%" alt="9" />
+  <img src="https://github.com/user-attachments/assets/a7984e8c-03a5-493d-ad38-451377b93225" width="48%" alt="10" />
+  <img src="https://github.com/user-attachments/assets/10bae7a9-e299-4bbc-a10d-0826be01838e" width="48%" alt="11" />
+</p>
+
+## 📸 Скріншоти прошивкі перевода на укр мову замість китайської / Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1870dc37-f50b-49b5-b371-b819474378a4" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/a8daf77f-251b-4d84-8ad7-7b45150de7cc" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/aadd5230-9095-49d6-a5ab-fd194370b0a8" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/ae6af281-859d-4900-8a10-bb89124b65a2" width="48%" alt="11" />
 </p>
 
 ---

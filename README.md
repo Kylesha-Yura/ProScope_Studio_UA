@@ -5,8 +5,6 @@
 <img width="1434" height="920" alt="ProScope_20261210_233922" src="https://github.com/user-attachments/assets/df5cddf3-e344-494b-9b9a-c94580d36908" />
 <img width="1434" height="920" alt="ProScope_20261210_233856" src="https://github.com/user-attachments/assets/92d036b4-7d15-4d4a-9cfa-e56db3a4b1b0" />
 <img width="1434" height="920" alt="ProScope_20261210_233839" src="https://github.com/user-attachments/assets/5b0779b0-0946-43f8-b286-0bdf27f113f7" />
-<img width="1404" height="920" alt="ProScope_20261210_233640" src="https://github.com/user-attachments/assets/421348f2-0a63-4fd0-b1b1-6fa0cb94504a" />
-<img width="1400" height="920" alt="ProScope_20261210_233634" src="https://github.com/user-attachments/assets/7820844b-cb9b-4c5a-ac7d-323e5c00d8a5" />
 
 # 🖥️ Zeeweii Pro Oscilloscope Studio (by Kylesha.Yura)
 

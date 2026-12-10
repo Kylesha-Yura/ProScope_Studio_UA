@@ -1,11 +1,3 @@
-<img width="1434" height="920" alt="ProScope_20261210_234417" src="https://github.com/user-attachments/assets/10bae7a9-e299-4bbc-a10d-0826be01838e" />
-<img width="1434" height="920" alt="ProScope_20261210_234410" src="https://github.com/user-attachments/assets/a7984e8c-03a5-493d-ad38-451377b93225" />
-<img width="1434" height="920" alt="ProScope_20261210_234405" src="https://github.com/user-attachments/assets/2c417861-fd06-4bba-b703-1fe7abe8ccbf" />
-<img width="1434" height="920" alt="ProScope_20261210_234307" src="https://github.com/user-attachments/assets/c0ab987b-ae35-44b5-a823-0408b62963ec" />
-<img width="1434" height="920" alt="ProScope_20261210_233922" src="https://github.com/user-attachments/assets/df5cddf3-e344-494b-9b9a-c94580d36908" />
-<img width="1434" height="920" alt="ProScope_20261210_233856" src="https://github.com/user-attachments/assets/92d036b4-7d15-4d4a-9cfa-e56db3a4b1b0" />
-<img width="1434" height="920" alt="ProScope_20261210_233839" src="https://github.com/user-attachments/assets/5b0779b0-0946-43f8-b286-0bdf27f113f7" />
-
 # 🖥️ Zeeweii Pro Oscilloscope Studio (by Kylesha.Yura)
 
 **Платформа:** Windows 10 / 11 (x64) | **Версія:** 1.0.0 | **Мови:** Українська, English, Русский, 简体中文
@@ -36,7 +28,13 @@
   <img src="https://github.com/user-attachments/assets/1031520b-0712-4504-a147-7ea9bd2d88ae" width="420" alt="2" />
   <img src="https://github.com/user-attachments/assets/421348f2-0a63-4fd0-b1b1-6fa0cb94504a" width="420" alt="3" />
   <img src="https://github.com/user-attachments/assets/7820844b-cb9b-4c5a-ac7d-323e5c00d8a5" width="420" alt="4" />
-
+  <img src="https://github.com/user-attachments/assets/5b0779b0-0946-43f8-b286-0bdf27f113f7" width="420" alt="5" />
+  <img src="https://github.com/user-attachments/assets/92d036b4-7d15-4d4a-9cfa-e56db3a4b1b0" width="420" alt="6" />
+  <img src="https://github.com/user-attachments/assets/df5cddf3-e344-494b-9b9a-c94580d36908" width="420" alt="7" />
+  <img src="https://github.com/user-attachments/assets/c0ab987b-ae35-44b5-a823-0408b62963ec" width="420" alt="8" />
+  <img src="https://github.com/user-attachments/assets/2c417861-fd06-4bba-b703-1fe7abe8ccbf" width="420" alt="9" />
+  <img src="https://github.com/user-attachments/assets/a7984e8c-03a5-493d-ad38-451377b93225" width="420" alt="10" />
+  <img src="https://github.com/user-attachments/assets/10bae7a9-e299-4bbc-a10d-0826be01838e" width="420" alt="11" />
   
 </p>
 

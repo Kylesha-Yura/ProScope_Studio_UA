@@ -23,6 +23,14 @@
 
 ## 📸 Скріншоти Програми / Screenshots
 
+
+
+<img width="1583" height="920" alt="ProScope_20261211_005534" src="https://github.com/user-attachments/assets/4be5e39b-c4bb-4587-b664-e8641defee63" />
+
+
+
+
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/56dc54ba-fa44-4e7f-a4e6-75dc1f5afccc" width="48%" alt="1" />
   <img src="https://github.com/user-attachments/assets/1031520b-0712-4504-a147-7ea9bd2d88ae" width="48%" alt="2" />
@@ -35,6 +43,9 @@
   <img src="https://github.com/user-attachments/assets/2c417861-fd06-4bba-b703-1fe7abe8ccbf" width="48%" alt="9" />
   <img src="https://github.com/user-attachments/assets/a7984e8c-03a5-493d-ad38-451377b93225" width="48%" alt="10" />
   <img src="https://github.com/user-attachments/assets/10bae7a9-e299-4bbc-a10d-0826be01838e" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/9be6d920-2efc-4973-ad6b-72c640c9a031" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/922417ce-fde0-4800-9f90-d35f42f38c22" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/4be5e39b-c4bb-4587-b664-e8641defee63" width="48%" alt="11" />
 </p>
 
 ## 📸 Скріншоти прошивкі перевода на укр мову замість китайської / Screenshots

@@ -104,6 +104,10 @@
 
 Програма є повністю безкоштовною і розвивається завдяки підтримці спільноти радіоаматорів. Якщо вона стала вам у пригоді при ремонті чи налагодженні електроніки — ви можете підтримати автора через кнопку **«☕ Подякувати (Донат)»** безпосередньо в інтерфейсі програми.
 
+⚠️ Важлива особливість підключення USB (Hardware Note):
+Якщо підключити USB-кабель до вже увімкненого осцилографа при запущеній програмі, прилад може автоматично вимкнутися (через перехідний струм ініціалізації USB-чіпа CH340 та ліній COM-порту).
+Правильний порядок: спочатку підключіть USB-кабель до вимкненого осцилографа, а потім увімкніть живлення приладу — після цього зв'язок працюватиме стабільно навіть при повторному перепідключенні.
+(USB Connection Tip: Plugging the USB cable into an already powered-on oscilloscope while the PC app is running may cause the device to shut down due to CH340 initialization/inrush current. Recommended order: connect the USB cable while the oscilloscope is turned OFF, then power it ON — afterward, it will work reliably even if reconnected.)
 
 ## ⚠️ Примітка щодо запуску в Windows (SmartScreen та антивіруси)
 Програма скомпільована з Python у єдиний виконуваний файл (`ProScope_Studio_UA.exe`) за допомогою компілятора Nuitka і **не має платного цифрового підпису** розробника. 

@@ -3,7 +3,7 @@
 **Платформа:** Windows 10 / 11 (x64) | **Версія:** 1.0.0 | **Мови:** Українська, English, Русский, 简体中文
 
 
-Повноцінна програма для ПК для роботи з портативними осцилографами **Zeeweii DSO3D12 / DSO2512G** (на базі модифікованої прошивки **ZeeTweak**). Виводить живий сигнал у реальному часі на великий екран монітора, виконує автоматичні вимірювання за 15 параметрами та містить вбудований прошивальник.
+Повноцінна програма для ПК для роботи з портативними осцилографами **Zeeweii DSO3D12 / DSO2512G** (на базі модифікованої прошивки **ZeeTweak**). (програму провіряв тількі на Zeeweii DSO3D12) Виводить живий сигнал у реальному часі на великий екран монітора, виконує автоматичні вимірювання за 15 параметрами та містить вбудований прошивальник.
 
 *(A full-featured PC software suite for **Zeeweii DSO3D12 / DSO2512G** portable oscilloscopes powered by **ZeeTweak** firmware. Provides real-time waveform streaming, 15 automated measurements, FFT spectrum analyzer, cursors, and a built-in firmware flasher.)*
 
@@ -32,7 +32,7 @@
 
 
 <img width="1583" height="920" alt="ProScope_20261211_005534" src="https://github.com/user-attachments/assets/4be5e39b-c4bb-4587-b664-e8641defee63" />
-<img width="1583" height="920" alt="ProScope_20261211_005534" src="https://github.com/user-attachments/assets/99bf95dd-7983-496d-9b2f-b022cba7cde1" />
+<img width="1583" height="920" alt="ProScope_20261211_005534" src="https://github.com/user-attachments/assets/2fa9a0c9-ab39-48e9-a58c-df1488445119" />
 
 
 <p align="center">

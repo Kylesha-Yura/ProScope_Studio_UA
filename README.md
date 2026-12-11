@@ -47,11 +47,11 @@
   <img src="https://github.com/user-attachments/assets/2c417861-fd06-4bba-b703-1fe7abe8ccbf" width="48%" alt="9" />
   <img src="https://github.com/user-attachments/assets/a7984e8c-03a5-493d-ad38-451377b93225" width="48%" alt="10" />
   <img src="https://github.com/user-attachments/assets/10bae7a9-e299-4bbc-a10d-0826be01838e" width="48%" alt="11" />
-  <img src="https://github.com/user-attachments/assets/9be6d920-2efc-4973-ad6b-72c640c9a031" width="48%" alt="11" />
-  <img src="https://github.com/user-attachments/assets/922417ce-fde0-4800-9f90-d35f42f38c22" width="48%" alt="11" />
-  <img src="https://github.com/user-attachments/assets/4be5e39b-c4bb-4587-b664-e8641defee63" width="48%" alt="11" />
-  <img src="https://github.com/user-attachments/assets/a360e4b3-3813-468d-a11e-9cb486569dc0" width="48%" alt="11" />
-  <img src="https://github.com/user-attachments/assets/117448af-0c05-40e1-a6d1-660f1c9ef24a" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/9be6d920-2efc-4973-ad6b-72c640c9a031" width="48%" alt="12" />
+  <img src="https://github.com/user-attachments/assets/922417ce-fde0-4800-9f90-d35f42f38c22" width="48%" alt="13" />
+  <img src="https://github.com/user-attachments/assets/4be5e39b-c4bb-4587-b664-e8641defee63" width="48%" alt="14" />
+  <img src="https://github.com/user-attachments/assets/a360e4b3-3813-468d-a11e-9cb486569dc0" width="48%" alt="15" />
+  <img src="https://github.com/user-attachments/assets/117448af-0c05-40e1-a6d1-660f1c9ef24a" width="48%" alt="16" />
 </p>
 
 
@@ -59,10 +59,10 @@
 ## 📸 Скріншоти прошивкі перевода на укр мову замість китайської / Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1870dc37-f50b-49b5-b371-b819474378a4" width="48%" alt="11" />
-  <img src="https://github.com/user-attachments/assets/a8daf77f-251b-4d84-8ad7-7b45150de7cc" width="48%" alt="11" />
-  <img src="https://github.com/user-attachments/assets/aadd5230-9095-49d6-a5ab-fd194370b0a8" width="48%" alt="11" />
-  <img src="https://github.com/user-attachments/assets/ae6af281-859d-4900-8a10-bb89124b65a2" width="48%" alt="11" />
+  <img src="https://github.com/user-attachments/assets/1870dc37-f50b-49b5-b371-b819474378a4" width="48%" alt="17" />
+  <img src="https://github.com/user-attachments/assets/a8daf77f-251b-4d84-8ad7-7b45150de7cc" width="48%" alt="18" />
+  <img src="https://github.com/user-attachments/assets/aadd5230-9095-49d6-a5ab-fd194370b0a8" width="48%" alt="19" />
+  <img src="https://github.com/user-attachments/assets/ae6af281-859d-4900-8a10-bb89124b65a2" width="48%" alt="20" />
 </p>
 
 ---

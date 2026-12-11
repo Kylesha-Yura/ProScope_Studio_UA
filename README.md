@@ -1,4 +1,5 @@
-<meta name="google-site-verification" content="2ux__HjyxR8puSewC_ta_loo6dHl3yO-ZqOKtyVNV3o" /># 🖥️ Zeeweii Pro Oscilloscope Studio (by Kylesha.Yura)
+<meta name="google-site-verification" content="2ux__HjyxR8puSewC_ta_loo6dHl3yO-ZqOKtyVNV3o" />
+# 🖥️ Zeeweii Pro Oscilloscope Studio (by Kylesha.Yura)
 
 **Платформа:** Windows 10 / 11 (x64) | **Версія:** 1.0.0 | **Мови:** Українська, English, Русский, 简体中文
 

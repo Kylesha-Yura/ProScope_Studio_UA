@@ -14,7 +14,9 @@ EN (A full-featured PC software suite for Zeeweii DSO3D12 / DSO2512G portable os
 ---
 
 
-✨ Що нового у v1.2.0 / What's New
+✨ Що нового у v1.4.0 / What's New
+
+• Новий інтерактивний 3D-режим: об'ємна 3D-модель форми сигналу з візуалізацією високочастотних імпульсів та наводок (червоні сплески назовні, сині провали всередину).
 
 • 📟 Цифровий мультиметр (DMM Mode): Повноцінне велике табло мультиметра в реальному часі (2400 baud, протокол FS9922) — відображає показання напруги, струму, опору, ємності, частоти, температури, режими AUTO / DC / AC / REL / HOLD / MIN / MAX та звуковий сигнал прозвонки (потрібна прошивка ZeeTweak v5.1+).
 • 💬 Спільний чат та обмін осцилограмами: Вбудований онлайн-чат радіоаматорів безпосередньо в програмі (останні 10 повідомлень) із можливістю миттєво поділитися скріншотом осцилограми в один клік та переглянути знімки в повному розмірі.
@@ -35,7 +37,9 @@ EN (A full-featured PC software suite for Zeeweii DSO3D12 / DSO2512G portable os
 
 📸 Скріншоти програми / Screenshots
 
-<img width="1583" height="920" alt="ProScope_20261211_005534" src="https://github.com/user-attachments/assets/4be5e39b-c4bb-4587-b664-e8641defee63" />
+
+<img width="1400" height="990" alt="6" src="https://github.com/user-attachments/assets/64a71c03-be79-4ae5-a9bf-53b6dee6184b" />
+
 <img width="1583" height="920" alt="ProScope_20261211_005534" src="https://github.com/user-attachments/assets/2fa9a0c9-ab39-48e9-a58c-df1488445119" />
 <img width="1400" height="990" alt="ProScope_20261215_013012" src="https://github.com/user-attachments/assets/dad5a146-a50b-4b64-b066-903d5ba1bb46" />
 

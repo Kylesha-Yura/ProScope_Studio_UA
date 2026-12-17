@@ -78,12 +78,14 @@ EN (A full-featured PC software suite for Zeeweii DSO3D12 / DSO2512G portable os
 ## 📥 Завантаження та встановлення / Download & Setup
 
 1. Перейдіть у розділ **Releases** (справа на цій сторінці GitHub).
-https://github.com/Kylesha-Yura/ProScope_Studio_UA/releases
-2. Завантажте:
+
+2. github.com/Kylesha-Yura/ProScope_Studio_UA/releases
+
+3. Завантажте:
    * **`ProScope_Studio_v*.*.*.exe`** — готова автономна програма (не потребує встановлення Python).
    * **`Driver_CH341SER.EXE`** — USB-драйвер (встановіть, якщо Windows не визначає COM-порт осцилографа).
    * **`ZeeTweak_v5.1_UA.fls`** — файл модифікованої прошивки з підтримкою зв'язку з ПК та українським меню (за потреби).
-3. Підключіть осцилограф по USB та запустіть `ProScope_Studio_UA.exe`.
+4. Підключіть осцилограф по USB та запустіть `ProScope_Studio_UA.exe`.
 
 ---
 

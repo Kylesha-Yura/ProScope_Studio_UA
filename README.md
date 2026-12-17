@@ -1,4 +1,4 @@
-# 🖥️ Zeeweii ProScope_Studio (by Kylesha.Yura)
+# 🖥️ Zeeweii Pro Oscilloscope Studio (by Kylesha.Yura)
 
 **Платформа:** Windows 10 / 11 (x64) | **Версія:** 1.0.0 | **Мови:** Українська, English, Русский, 简体中文
 

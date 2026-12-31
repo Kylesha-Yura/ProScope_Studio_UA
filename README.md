@@ -84,6 +84,8 @@ https://www.youtube.com/watch?v=C2QHgZvljhU&t=7s
 
 <img width="1400" height="990" alt="ProScope_20261231_080427" src="https://github.com/user-attachments/assets/2a87c11d-2551-4755-b5a7-5db527ae0ab2" />
 
+<img width="1385" height="1015" alt="Знімок екрана 2026-12-31 082349" src="https://github.com/user-attachments/assets/77981853-4b5c-4d42-bd13-ab627c268a16" />
+
 
 <img width="1400" height="990" alt="ProScope_20261228_101409" src="https://github.com/user-attachments/assets/2fdfdf8a-8ca8-4944-aff0-0d519892ca1d" />
 

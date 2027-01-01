@@ -79,8 +79,10 @@ EN (A full-featured PC software suite for Zeeweii DSO3D12 / DSO2512G portable os
 
 https://www.youtube.com/watch?v=C2QHgZvljhU&t=7s
 
+<img width="1400" height="990" alt="ProScope_20270101_225204" src="https://github.com/user-attachments/assets/f6f7d1f9-7df7-4f9c-80ee-1297bfb14656" />
 
-<img width="1400" height="990" alt="ProScope_20261231_084617" src="https://github.com/user-attachments/assets/1c3207fb-41e9-405c-b8b5-c831ac94c325" />
+<img width="1395" height="1017" alt="Знімок екрана 2027-01-01 225428" src="https://github.com/user-attachments/assets/25149d46-7a99-429b-ad18-113805af4170" />
+
 
 <img width="1400" height="990" alt="ProScope_20261231_080427" src="https://github.com/user-attachments/assets/2a87c11d-2551-4755-b5a7-5db527ae0ab2" />
 
